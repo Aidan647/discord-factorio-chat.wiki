@@ -18,7 +18,7 @@
 > **Type:** string  
 > Path to the server log file using --console-log argument  
 > Example: `E:/Factorio/log.txt`
-***
+
 # DiscordMessageFormat
 **Type:** string  
 **Custom fields:** user, message  
