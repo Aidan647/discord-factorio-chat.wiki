@@ -96,7 +96,7 @@ how message is sent to Factorio
 > Command prefix
 > ***
 > ## _Other fields_
-> See [Commands](#commands)
+> See [Commands](https://github.com/Aidan647/discord-factorio-chat/wiki/Commands)
 
 # Welcome
 > ### InGame
