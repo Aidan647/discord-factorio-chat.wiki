@@ -19,13 +19,13 @@
 > Path to the server log file using --console-log argument  
 > Example: `E:/Factorio/log.txt`
 ***
-## DiscordMessageFormat
+# DiscordMessageFormat
 **Type:** string  
 **Custom fields:** user, message  
 **Default:** `**{user}:** {message}`  
 how message is sent to Discord  
 ***
-## FactorioMessageFormat
+# FactorioMessageFormat
 **Type:** string  
 **Custom fields:** user, message  
 **Default:** `[{user}]: {message}`  
