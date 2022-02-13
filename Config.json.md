@@ -115,7 +115,7 @@ how message is sent to Factorio
 > **Default:** `true`  
 > Welcome new players in Discord
 > ***
-> ### WelcomeMessage
+> ### DiscordMessage
 > **Type:** string  
 > **Custom fields:** user  
 > **Default:** `**{user}** joined the server for the first time!`  
