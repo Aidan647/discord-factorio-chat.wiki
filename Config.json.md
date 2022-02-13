@@ -19,17 +19,17 @@
 > Path to the server log file using --console-log argument  
 > Example: `E:/Factorio/log.txt`
 ***
-> ## DiscordMessageFormat
-> **Type:** string  
-> **Custom fields:** user, message  
-> **Default:** `**{user}:** {message}`  
-> how message is sent to Discord  
-> ***
-> ## FactorioMessageFormat
-> **Type:** string  
-> **Custom fields:** user, message  
-> **Default:** `[{user}]: {message}`  
-> how message is sent to Factorio
+## DiscordMessageFormat
+**Type:** string  
+**Custom fields:** user, message  
+**Default:** `**{user}:** {message}`  
+how message is sent to Discord  
+***
+## FactorioMessageFormat
+**Type:** string  
+**Custom fields:** user, message  
+**Default:** `[{user}]: {message}`  
+how message is sent to Factorio
 
 # JoinLeave
 > ### Enable
