@@ -31,6 +31,19 @@ how message is sent to Discord
 **Default:** `[{user}]: {message}`  
 how message is sent to Factorio
 
+# Chat
+> ### ResolveItems
+> **Type:** boolean  
+> **Default:** `true`  
+> Resolve items to human readable form
+
+# Players
+> ### VerifyInterval
+> **Type:** number  
+> **Default:** `60`  
+> Interval time in seconds to sync online players to verify count  
+> 0 to disable
+
 # JoinLeave
 > ### Enable
 > **Type:** boolean  
